@@ -1,0 +1,9 @@
+function showVipBoost(active){
+  const el=document.getElementById("vipBoost");
+  if(!el)return;
+  el.style.display=active?"block":"none";
+  if(!active)return;
+  let f=0,t0=performance.now();
+  const tick=now=>{f++;if(now-t0<1000)return requestAnimationFrame(tick);el.textContent=`BOOST +20% (visual) · Tela: ${f} Hz/FPS`};
+  requestAnimationFrame(tick);
+}
