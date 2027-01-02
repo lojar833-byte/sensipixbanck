@@ -1,8 +1,0 @@
-  <div class="b" id="vipBox" style="display:none">
-    <div id="vipBoost" style="display:none;padding:8px 12px;border-radius:8px;background:#0f291e;color:#4ade80;font-weight:700">
-      BOOST ATIVO · +20% (simulação visual)
-    </div>
-    <b>Modo VIP: Perfil CPU/FPS (exportável)</b>
-    ...
-  </div>
-  
